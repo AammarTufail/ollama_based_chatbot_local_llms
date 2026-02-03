@@ -1,0 +1,4 @@
+# ignore .venv
+.venv/
+# ignore Python cache files
+__pycache__/
